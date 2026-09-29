@@ -53,20 +53,20 @@
 ### Agenda
 * Create Issues & Milestones on GitHub
 * Overview of Sprints
-   *Sprint 1 due 10/20
+   * Sprint 1 due 10/20
       * Set up courses database and the pages
       * Set up user accounts and posting ability
       * Basic navigation
-   *Sprint 2- Presenting Tues Nov 19th
-      *Add comments and replies
-      *Add search functionality
-      *Improve interfaces
-      *AI Stuff?
-   *Sprint 3 - Presenting Tues Dec 10th
-      *User profile / account management
-      *User editing / deleting posts
-      *Test the complete system and fix bugs
-
-
+   * Sprint 2- Presenting Tues Nov 19th
+      * Add comments and replies
+      * Add search functionality
+      * Improve interfaces
+      * AI Stuff?
+   * Sprint 3 - Presenting Tues Dec 10th
+      * User profile / account management
+      * User editing / deleting posts
+      * Test the complete system and fix bugs
 
 ### Next Meeting
+* Scrum Meeting with professor
+* Start implementation

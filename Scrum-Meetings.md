@@ -6,6 +6,7 @@
 | **1** | [Thursday 9/17/26](#meeting-1--thursday-9172026) | Pre-sprint |
 | **2** | [Monday 9/21/26](#meeting-2--monday-9212026) | Pre-sprint |
 | **3** | [Thursday 9/24/26](#meeting-3--thursday-9242026) | Sprint 1 |
+| **4** | [Tuesday 9/29/26](#meeting-4--tuesday-9292026) | Sprint 1 |
 
 ##  Meeting 1 — Thursday 9/17/2026
 **Phase:** Pre-sprint  
@@ -70,3 +71,21 @@
 ### Next Meeting
 * Scrum Meeting with professor
 * Start implementation
+
+##  Meeting 4 — Tuesday 9/29/2026 
+**Phase:** Sprint 1  
+**Attendance:** Kayla, Amarda, Ronald, Nick, Elyas
+### Review
+* Assignment 1 Finished - functional & nonfunctional requirements, stakeholders, added to GitHub
+* Sprint 2 Planning complete
+
+### Agenda
+Tasks to be done before next meeting (10/6)
+* Basic home page & course page layout - Elyas
+* User account creation & login - Kayla
+* Set up databases - Amarda
+* Course searching & validation - Nick
+
+### Next Meeting
+* Review what's been done
+* Assign new tasks
